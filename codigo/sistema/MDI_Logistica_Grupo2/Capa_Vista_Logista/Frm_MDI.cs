@@ -10,6 +10,10 @@ using System.Windows.Forms;
 using Capa_Vista_Seguridad;
 using Capa_Controlador_Seguridad;
 using System.Drawing.Imaging;
+using Capa_Vista_Facultades;
+using System.IO;
+using System.Reflection;
+using Capa_Vista_Reporteador;
 
 
 namespace Capa_Vista_Logista
@@ -138,6 +142,66 @@ namespace Capa_Vista_Logista
             this.Close();
         }
 
-      
+        private void reporteadorToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Frm_Reportes m = new Frm_Reportes();
+            m.ShowDialog();
+            this.Close();
+        }
+
+        private void facultadesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Frm_Facultades m = new Frm_Facultades();
+            m.ShowDialog();
+            this.Close();
+
+        }
+
+        private void bitacoraToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Frm_Bitacora m = new Frm_Bitacora();
+            m.ShowDialog();
+            this.Close();
+        }
+
+        private void crearUsuarioToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Frm_Usuario m = new Frm_Usuario();
+            m.ShowDialog();
+            this.Close();
+        }
+
+        private void aplicacionesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmAplicacion m = new FrmAplicacion();
+            m.ShowDialog();
+            this.Close();
+        }
+
+        private void aplicacionUsuarioToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Frm_asignacion_aplicacion_usuario m = new Frm_asignacion_aplicacion_usuario();
+            m.ShowDialog();
+            this.Close();
+        }
+
+        private void perfilUsuarioToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Frm_asignacion_perfil_usuario m = new Frm_asignacion_perfil_usuario();
+            m.ShowDialog();
+            this.Close();
+        }
+
+        private void aplicacionPerfilesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Frm_Permisos_Perfiles m = new Frm_Permisos_Perfiles();
+            m.ShowDialog();
+            this.Close();
+        }
+
+        private void cambioDeContrasenaToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+           
+        }
     }
 }
