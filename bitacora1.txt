@@ -1,0 +1,29 @@
+commit 50acffe7e9fd06a18ea81c877a7d7160d82d2e7f
+Author: Leticia Sontay <lsontayc1@miumg.edu.gt>
+Date:   Thu Jun 4 11:30:45 2026 -0600
+
+    Se agregan modificaciones ultimas
+
+commit 656a77bf1446af9772d8f4c00b700197815389a2
+Author: Leticia Sontay <lsontayc1@miumg.edu.gt>
+Date:   Thu Jun 4 11:20:56 2026 -0600
+
+    Se hacen cambios
+
+commit cbfc3b01d72ef63b1fac5ee4fe69897c20a01c7c
+Author: Leticia Sontay <lsontayc1@miumg.edu.gt>
+Date:   Thu Jun 4 11:05:59 2026 -0600
+
+    Se agregan mmodificaciones de mantenimiento y mdi
+
+commit d8a87a847e102e76576f7a57a012cd7e17a202fb
+Author: Leticia Sontay <lsontayc1@miumg.edu.gt>
+Date:   Thu Jun 4 10:47:57 2026 -0600
+
+    Se agrega navegador en facultades y se asigna codigo y codigos
+
+commit 41496f17f6f1635d2fd22a92e4a718a8cf309d3f
+Author: Leticia Sontay <lsontayc1@miumg.edu.gt>
+Date:   Thu Jun 4 10:41:34 2026 -0600
+
+    Se agrega cript, y se hace base para empezar proceso
