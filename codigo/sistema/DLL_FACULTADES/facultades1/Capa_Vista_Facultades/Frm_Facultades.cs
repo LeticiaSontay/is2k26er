@@ -8,11 +8,11 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace Vista_Facultad
+namespace Capa_Vista_Facultades
 {
-    public partial class Form1 : Form
+    public partial class Frm_Facultades : Form
     {
-        public Form1()
+        public Frm_Facultades()
         {
             InitializeComponent();
             //parametros para navegador
@@ -28,10 +28,10 @@ namespace Vista_Facultad
             };
 
             string[] columnas = {
-     "aulas",
-     "Codigo_aula",
-     "Nombre_Aula",
-     "Estatus_Aula"
+     "facultades",
+     "Codigo_facultad",
+     "Nombre_facultad",
+     "Estatus_facultad"
 
  };
 
@@ -43,7 +43,7 @@ namespace Vista_Facultad
 
 
 
-            int id_aplicacion = 630;
+            int id_aplicacion = 610;
             int id_modulo = 5;
 
             navegador1.IPkId_Aplicacion = id_aplicacion;
@@ -53,12 +53,7 @@ namespace Vista_Facultad
             navegador1.SAlias = columnas;
             navegador1.SEtiquetas = sEtiquetas;
             navegador1.mostrarDatos();
-        }
+        
     }
-
-        private void navegador1_Load(object sender, EventArgs e)
-        {
-
-        }
     }
-
+}

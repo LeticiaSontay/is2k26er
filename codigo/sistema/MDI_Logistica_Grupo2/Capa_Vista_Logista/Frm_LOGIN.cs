@@ -46,6 +46,7 @@ namespace Capa_Vista_Logista
 
                 // Guardar sesión
                 Cls_Usuario_Conectado.IniciarSesion(iIdUsuario, sNombreUsuarioReal, iIdPerfil);
+                Capa_Modelo_Seguridad.Cls_Usuario_Conectado.IniciarSesion(iIdUsuario, sNombreUsuarioReal);
 
 
                 // Registrar inicio en bitácora

@@ -1,7 +1,7 @@
 ﻿
-namespace Vista_Facultad
+namespace Capa_Vista_Facultades
 {
-    partial class Form1
+    partial class Frm_Facultades
     {
         /// <summary>
         /// Required designer variable.
@@ -36,23 +36,22 @@ namespace Vista_Facultad
             // 
             this.navegador1.IPkId_Aplicacion = 0;
             this.navegador1.IPkId_Modulo = 0;
-            this.navegador1.Location = new System.Drawing.Point(3, 2);
+            this.navegador1.Location = new System.Drawing.Point(0, 1);
             this.navegador1.Name = "navegador1";
             this.navegador1.SAlias = null;
             this.navegador1.SEtiquetas = null;
             this.navegador1.Size = new System.Drawing.Size(1180, 488);
             this.navegador1.SNombreTabla = null;
             this.navegador1.TabIndex = 0;
-            this.navegador1.Load += new System.EventHandler(this.navegador1_Load);
             // 
-            // Form1
+            // Frm_Facultades
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1195, 607);
+            this.ClientSize = new System.Drawing.Size(1192, 601);
             this.Controls.Add(this.navegador1);
-            this.Name = "Form1";
-            this.Text = "Form1";
+            this.Name = "Frm_Facultades";
+            this.Text = "Frm_Facultades";
             this.ResumeLayout(false);
 
         }
