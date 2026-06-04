@@ -43,7 +43,7 @@ namespace Capa_Vista_Facultades
 
 
 
-            int id_aplicacion = 710;
+            int id_aplicacion = 630;
             int id_modulo = 5;
 
             navegador1.IPkId_Aplicacion = id_aplicacion;
