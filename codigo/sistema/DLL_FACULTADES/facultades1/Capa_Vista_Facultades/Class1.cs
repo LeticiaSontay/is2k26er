@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Vista_Facultad
+namespace Capa_Vista_Facultades
 {
     public class Class1
     {
