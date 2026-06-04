@@ -28,7 +28,7 @@ namespace Capa_Vista_Facultades
             };
 
             string[] columnas = {
-     "facultades",
+     "Facultades1",
      "Codigo_facultad",
      "Nombre_facultad",
      "Estatus_facultad"
@@ -43,7 +43,7 @@ namespace Capa_Vista_Facultades
 
 
 
-            int id_aplicacion = 610;
+            int id_aplicacion = 710;
             int id_modulo = 5;
 
             navegador1.IPkId_Aplicacion = id_aplicacion;
